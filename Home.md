@@ -11,5 +11,6 @@ Purna:
 -- Work on add to PL
 
 Khalid:
-
+-- Add last pages 
+-- test queries 
 Tarush: Work on sessionStart(), sessionEnd(), songplaylistsearch() and artistsearch()
